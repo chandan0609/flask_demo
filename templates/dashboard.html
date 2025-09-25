@@ -1,0 +1,29 @@
+{% extends "base.html" %} 
+
+{% block title %}Dashboard - My FlaskApp{% endblock %} 
+
+ 
+
+{% block content %} 
+
+<div class="text-center"> 
+
+  <img src="{{ url_for('static', filename='images/profile.png') }}" alt="profile" width="120" class="rounded-circle mb-3"> 
+
+  <h2>Welcome, {{ user }} </h2> 
+
+  <p class="lead">This is your dashboard. Use the navbar to go to other pages.</p> 
+
+ 
+
+  <div class="mt-4"> 
+
+    <a href="{{ url_for('profile') }}" class="btn btn-outline-primary me-2">View Profile</a> 
+
+    <a href="{{ url_for('logout') }}" class="btn btn-danger">Logout</a> 
+
+  </div> 
+
+</div> 
+
+{% endblock %} 

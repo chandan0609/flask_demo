@@ -1,0 +1,51 @@
+/* style.css - small custom tweaks */ 
+
+body { 
+
+    background-color: #f3f6f9; 
+
+    min-height: 100vh; 
+
+    display: flex; 
+
+    flex-direction: column; 
+
+} 
+
+ 
+
+main.container { 
+
+    flex: 1 0 auto; 
+
+} 
+
+ 
+
+/* Card look for login */ 
+
+.card { 
+
+    border-radius: 12px; 
+
+} 
+
+ 
+
+/* Footer always visible at bottom */ 
+
+footer { 
+
+    margin-top: auto; 
+
+} 
+
+ 
+
+/* Small responsive form tweaks */ 
+
+@media (max-width: 576px) { 
+
+    .card { margin: 10px; } 
+
+} 
